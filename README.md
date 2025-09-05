@@ -1,0 +1,2 @@
+# Jammie
+Spotify Plugin
